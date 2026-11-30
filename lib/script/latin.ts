@@ -2,8 +2,8 @@
 // marks of the Arabic letters.
 
 const LETTER = "[A-Za-zÀ-ɏ\\u0307]";
-/** A word: letters, joined by apostrophes and hyphens ("Kur’ân’ın", "Risale-i", "a’mal-i"). */
-export const WORD_SOURCE = `${LETTER}+(?:(?:[’'‘]-?|-)${LETTER}+)*`;
+/** A word: letters, joined by apostrophes and hyphens ("Kur’ân’ın", "Risale-i", "a’mal-i"), also the non-breaking hyphens (U+2011) of the books. */
+export const WORD_SOURCE = `${LETTER}+(?:(?:[’'‘][-\\u2011]?|[-\\u2011])${LETTER}+)*`;
 export const WORD = new RegExp(WORD_SOURCE, "gu");
 
 const DIGITS: Record<string, string> = Object.fromEntries(
@@ -11,14 +11,15 @@ const DIGITS: Record<string, string> = Object.fromEntries(
 );
 const MARKS: Record<string, string> = { ",": "،", "?": "؟", ";": "؛" };
 
-/** Turkish lower case, the apostrophes as ’. */
+/** Turkish lower case, the apostrophes as ’, the non-breaking hyphens of the books as -. */
 export function lower(word: string): string {
   return word
     .replaceAll("I", "ı")
     .replaceAll("İ", "i")
     .toLowerCase()
     .replaceAll("i̇", "i")
-    .replace(/['‘]/g, "’");
+    .replace(/['‘]/g, "’")
+    .replaceAll("\u2011", "-");
 }
 
 /** `text` with Arabic digits and the Arabic comma, question mark and semicolon. */
