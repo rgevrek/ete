@@ -52,13 +52,25 @@ export function escapeAttr(text: string): string {
   );
 }
 
-const isOrnament = (text: string) => /^\s*[ij]\s*$/.test(text);
+/** The font an element sets: true for Hoefler's ornaments ("ji", "$ $ $", the i … j around a number),
+ *  false for another (souvenir-11 …), null where it sets none. */
+export function ornamentFont(classes: string): boolean | null {
+  if (classes.includes("hoefler")) return true;
+  return /\b[a-z]+-\d+\b/.test(classes) ? false : null;
+}
+
+/** Within an ornament: the innermost font set is Hoefler's. */
+export const inOrnament = (stack: { hoefler: boolean | null }[]) => {
+  for (let i = stack.length - 1; i >= 0; i--) if (stack[i].hoefler !== null) return stack[i].hoefler;
+  return false;
+};
 
 type Open = {
   name: string;
   /** the element written for it, null for none */
   out: string | null;
-  hoefler: boolean;
+  /** ornamentFont of the element */
+  hoefler: boolean | null;
   heading?: Heading;
   /** its start tag on the next page, when a page break is within it */
   reopen: string;
@@ -102,7 +114,6 @@ export function parseBook(slug: string, source: string, slugs: Set<string>, form
   let titleText = "";
   let text = "";
 
-  const hoefler = () => stack.some((o) => o.hoefler);
   /** within the body of a footnote: a <details> outside its <summary> */
   const footnote = () => {
     for (let i = stack.length - 1; i >= 0; i--) {
@@ -142,7 +153,7 @@ export function parseBook(slug: string, source: string, slugs: Set<string>, form
       return;
     }
     if (!inBody) return;
-    const ornament = hoefler() && isOrnament(t);
+    const ornament = inOrnament(stack);
     if (!ornament) {
       forms?.(t);
       letters += t.length;
@@ -169,11 +180,11 @@ export function parseBook(slug: string, source: string, slugs: Set<string>, form
             // a break of no number among numbered ones: the page goes on ("57-2")
             breakPage(page ?? label);
           } else if (unnumbered) breakPage(String(pages.length + 2));
-          stack.push({ name, out: null, hoefler: false, reopen: "" });
+          stack.push({ name, out: null, hoefler: null, reopen: "" });
           return;
         }
         if (SKIP.has(name)) {
-          stack.push({ name, out: null, hoefler: false, reopen: "" });
+          stack.push({ name, out: null, hoefler: null, reopen: "" });
           return;
         }
 
@@ -242,7 +253,7 @@ export function parseBook(slug: string, source: string, slugs: Set<string>, form
         stack.push({
           name,
           out: isVoid ? null : out,
-          hoefler: classes.some((c) => c.includes("hoefler")),
+          hoefler: ornamentFont(classes.join(" ")),
           heading,
           reopen: isVoid ? "" : `<${out}${attrText(false, ["devam"])}>`,
         });

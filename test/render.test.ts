@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { echoes, writeText, type Writer } from "@/lib/books/render";
+import { echoes, renderPage, writeText, type Writer } from "@/lib/books/render";
 import { ete } from "@/lib/script/ete";
 
 const w: Writer = { ottoman: (f) => ({ ben: "بن", gibi: "كبى" })[f] ?? null, ete: (f) => ete(f) };
@@ -44,5 +44,19 @@ describe("ETE: Allah and Muhammed", () => {
     expect(ete("allah’ın")).toBe("الله" + ete("-ın"));
     expect(ete("muhammed’e")).toBe("محمد" + ete("-e"));
     for (const f of ["allah", "allahın", "muhammed", "muhammede", "muhammediye"]) expect(eteToLatin(ete(f)!)).toBe(f);
+  });
+});
+
+describe("renderPage: the ornament font", () => {
+  it("shows its signs as they are, never in another script, but a number set in another font within it", () => {
+    const html = renderPage(
+      '<p class="baslik hoefler-14">ji</p><p class="hoefler-14">$ $ $</p><h2 class="hoefler-11 siyah">i<span class="souvenir-11"> 221 </span>j</h2><p>Ben gibi</p>',
+      w,
+    );
+    expect(html).toContain('<p class="baslik hoefler-14">ji</p>');
+    expect(html).toContain('<p class="hoefler-14">$ $ $</p>');
+    expect(html).toMatch(/<h2 class="hoefler-11 siyah">i<span class="souvenir-11"><span class="n[la]">/);
+    expect(html).toMatch(/<\/span><\/span>j<\/h2>/);
+    expect(rows(html, "o")).toEqual(["بن", "كبى"]);
   });
 });

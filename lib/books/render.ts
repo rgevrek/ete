@@ -8,7 +8,7 @@ import { ete } from "../script/ete";
 import { lower, marks, splitWords } from "../script/latin";
 import { explain, type Explained, type Origin } from "../script/koken";
 import { ottoman } from "../script/ottoman";
-import { escapeAttr, escapeText } from "./parse";
+import { escapeAttr, escapeText, inOrnament, ornamentFont } from "./parse";
 
 const VOID = new Set(["br", "img", "hr", "wbr"]);
 
@@ -179,10 +179,11 @@ export function writeText(text: string, w: Writer): string {
 export function renderPage(html: string, w: Writer): string {
   let out = "";
   let text = "";
-  const stack: { hoefler: boolean; arabic: boolean }[] = [];
+  const stack: { hoefler: boolean | null; arabic: boolean }[] = [];
   const flush = () => {
     if (!text) return;
-    const ornament = stack.some((s) => s.hoefler) && /^\s*[ij]\s*$/.test(text);
+    // the signs of the ornament font are shown as they are, in it, never written in another script
+    const ornament = inOrnament(stack);
     const arabic = stack.at(-1)?.arabic;
     out += ornament || arabic ? escapeText(text) : writeText(text, w);
     text = "";
@@ -198,7 +199,7 @@ export function renderPage(html: string, w: Writer): string {
         // within Arabic or Persian an element of no language is of it
         const parent = stack.at(-1)?.arabic ?? false;
         stack.push({
-          hoefler: (attrs.class ?? "").includes("hoefler"),
+          hoefler: ornamentFont(attrs.class ?? ""),
           arabic: lang ? /^(ar|fa)/.test(lang) : parent,
         });
       },
