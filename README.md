@@ -35,6 +35,29 @@ takes the table of contents from the headlines (README of the books), and render
 stack of the three; the checkboxes show rows by CSS (`app/kitap.css`). Without Latin the text is
 right to left.
 
+## Functions (forecode)
+
+The functions of ETE are one API (`lib/api.ts`), served by [forecode](https://github.com/innothinq/forecode)
+as HTTP routes, MCP tools and the runtime API that forecode.dev reads:
+
+| Function | HTTP | MCP |
+| --- | --- | --- |
+| `script.convert` | `POST /api/script/convert` | `script_convert` |
+| `books.list` | `GET /api/books` | `books_list` |
+| `books.getContents` | `GET /api/books/get-contents?slug=` | `books_get_contents` |
+| `books.getPage` | `GET /api/books/get-page?slug=&page=` | `books_get_page` |
+| `books.getPrint` | `GET /api/books/get-print?slug=&from=&to=` | `books_get_print` |
+| `dictionary.search` | `GET /api/dictionary/search?query=` | `dictionary_search` |
+| `dictionary.getMeanings` | `GET /api/dictionary/get-meanings?word=` | `dictionary_get_meanings` |
+
+A caller is a signed-in person (session cookie) or, with `KIMLIK_ISSUER` set, a person or their AI by a
+Kimlik token (`kmk_…`, app `ete`). MCP is at `/mcp`. The runtime API (`/_forecode/runtime/…`) is off
+until `FORECODE_DEPLOYMENT` and `FORECODE_PLATFORM` are set. `/api/cevir` and `/api/baski` keep their
+paths for the pages. `forecode.service.ts` describes how the platform would run ETE.
+
+The forecode packages come from `vendor/forecode` (`pnpm forecode:pack` packs them from `../forecode`)
+until 2.0.0-alpha.3 is published.
+
 ## Sign-in
 
 `/giris` sends a link (JWT, 15 minutes, used once) to an address in `ALLOWED_EMAILS`; the link

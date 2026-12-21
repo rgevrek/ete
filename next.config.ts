@@ -5,6 +5,8 @@ const config: NextConfig = {
   poweredByHeader: false,
   // The container image (Dockerfile) runs the self-contained server; data/ is copied next to it.
   output: "standalone",
+  // forecode's adapters are loaded by name at runtime (@forecode/runtime): not bundled.
+  serverExternalPackages: ["@forecode/runtime", "@forecode/local", "@forecode/memory", "@forecode/kubernetes"],
   async headers() {
     return [
       {

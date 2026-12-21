@@ -12,15 +12,21 @@
     "start": "next start",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "sync-data": "scripts/sync-data.sh"
+    "sync-data": "scripts/sync-data.sh",
+    "forecode:pack": "node tools/forecode-pack.mjs"
   },
   "dependencies": {
+    "@forecode/api": "2.0.0-alpha.3",
+    "@forecode/auth": "2.0.0-alpha.3",
+    "@forecode/core": "2.0.0-alpha.3",
+    "@forecode/runtime": "2.0.0-alpha.3",
     "htmlparser2": "12.0.0",
     "jose": "6.2.13",
-    "next": "16.4.2",
+    "next": "16.5.3",
     "nodemailer": "10.2.1",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
@@ -29,5 +35,17 @@
     "@types/react-dom": "^19.3.0",
     "typescript": "~6.0.3",
     "vitest": "^5.0.5"
+  },
+  "pnpm": {
+    "overrides": {
+      "@forecode/core": "file:vendor/forecode/forecode-core.tgz",
+      "@forecode/api": "file:vendor/forecode/forecode-api.tgz",
+      "@forecode/next": "file:vendor/forecode/forecode-next.tgz",
+      "@forecode/memory": "file:vendor/forecode/forecode-memory.tgz",
+      "@forecode/local": "file:vendor/forecode/forecode-local.tgz",
+      "@forecode/runtime": "file:vendor/forecode/forecode-runtime.tgz",
+      "@forecode/auth": "file:vendor/forecode/forecode-auth.tgz",
+      "@forecode/kubernetes": "file:vendor/forecode/forecode-kubernetes.tgz"
+    }
   }
 }
