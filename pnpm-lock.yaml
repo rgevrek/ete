@@ -80,43 +80,43 @@ packages:
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
   '@forecode/api@file:vendor/forecode/forecode-api.tgz':
-    resolution: {integrity: sha512-gNZpmDxmbEAyUmaeVpEN9GKUIvfLIGYXSkwzQfFmZyFTiFiGv47qCB4cJVcTbkxKqx+3gc0Z36C9o/03cUJ9ug==, tarball: file:vendor/forecode/forecode-api.tgz}
-    version: 2.0.0-alpha.3
+    resolution: {integrity: sha512-HQ/89zYWL8Yi2/Tz92hMzRVfESZ0cdtTMYGXdzHVIdI4qNO5tb99cNzc28reS+tiCwUMusa7BbYR2gBHP5lj2w==, tarball: file:vendor/forecode/forecode-api.tgz}
+    version: 2.0.0-alpha.7
     engines: {node: '>=22.18'}
 
   '@forecode/auth@file:vendor/forecode/forecode-auth.tgz':
-    resolution: {integrity: sha512-BV+0r0yYF9a83aEHj3H/vkv8z20RusqT/c7lMs4kT7c48pGOTwIg5eKZriafPSqw1Yxl3usXeZTbwL4SU+L23A==, tarball: file:vendor/forecode/forecode-auth.tgz}
-    version: 2.0.0-alpha.3
+    resolution: {integrity: sha512-Nr7OdPv3fLuEUgCodyBVn2j8xcpLyfcmANTmHgElvwV8q2UfX6rhpOGrsc0v0r8yyN4yaGARe5OxxBZRUK2ZVw==, tarball: file:vendor/forecode/forecode-auth.tgz}
+    version: 2.0.0-alpha.7
     engines: {node: '>=22.18'}
 
   '@forecode/core@file:vendor/forecode/forecode-core.tgz':
-    resolution: {integrity: sha512-EIp5H/lTLomAmQPxKOtDvRDH+u6XdFUZuSbjzx8nZn3i9lr5650D0CjEfkSOkIdr+JfIVYzOy9lVxikKgW9gHw==, tarball: file:vendor/forecode/forecode-core.tgz}
-    version: 2.0.0-alpha.3
+    resolution: {integrity: sha512-d7E/bjknSMIM5EiDrnwTbsx0Zci7Cr6Jj1P0rR8XhCeQbxn9XCaNY6ykFZj9ehyGZxWQGlPOEOUJ8rLg4GLn7w==, tarball: file:vendor/forecode/forecode-core.tgz}
+    version: 2.0.0-alpha.7
     engines: {node: '>=22.18'}
 
   '@forecode/kubernetes@file:vendor/forecode/forecode-kubernetes.tgz':
-    resolution: {integrity: sha512-I1BupfQntfMG3vj45MCbAFKud1pDOC3MrrLaR82hCPlejG6txzvcY9F3w54JxGZh5iCRYUtNg58UQtdF9ihOPQ==, tarball: file:vendor/forecode/forecode-kubernetes.tgz}
-    version: 2.0.0-alpha.3
+    resolution: {integrity: sha512-KlD7X6juHdmdOoEVxTvhxWXlmEcUA6v1E1auvqup/ojTdWj2GusgNR1DOwlvUwDVTwWcKNzKPoUaPVAJbhSTdQ==, tarball: file:vendor/forecode/forecode-kubernetes.tgz}
+    version: 2.0.0-alpha.7
     engines: {node: '>=22.18'}
 
   '@forecode/local@file:vendor/forecode/forecode-local.tgz':
-    resolution: {integrity: sha512-Lt5KTQMd7XITAvaJdSOp+ulFh20e7Fm5NaB5cXrzh3ybQNQiBsfPPLyGHGmTe/9Gh8/TsmvG40yes3qxHQ/2zg==, tarball: file:vendor/forecode/forecode-local.tgz}
-    version: 2.0.0-alpha.3
+    resolution: {integrity: sha512-F51Tv7cUkS/9tmtQlorLnHawk7+mklMHu99VNrjDBbJKDfrNUuzDJUEtAiiEkAAlQKRo0i7tdnsmLk6+C8l8RA==, tarball: file:vendor/forecode/forecode-local.tgz}
+    version: 2.0.0-alpha.7
     engines: {node: '>=22.18'}
 
   '@forecode/memory@file:vendor/forecode/forecode-memory.tgz':
-    resolution: {integrity: sha512-eyPBUt+R8T7O5SCrX6cszRNohPMvksKw4Jnl3RcXikhZfu56JOeed6UGSsDz/PXtZ0w+UpNBEDbIt6Zs+6jMlA==, tarball: file:vendor/forecode/forecode-memory.tgz}
-    version: 2.0.0-alpha.3
+    resolution: {integrity: sha512-yqZSickbp4vuRF76t4h9mn961j/+YW6NS88dcPpnJE2p7buEzNddvkGMOp/vQUWtwj6K7Yl9xMNdE47DmTW33Q==, tarball: file:vendor/forecode/forecode-memory.tgz}
+    version: 2.0.0-alpha.7
     engines: {node: '>=22.18'}
 
   '@forecode/next@file:vendor/forecode/forecode-next.tgz':
-    resolution: {integrity: sha512-HdHpaJGBBmV9u1wtnJQF8U5/xHj1/1XBLnZ5r2Y6B04qbLhAb+ETf7Tmg9JQa2B2yciqaZoc6EBZ+UgyIx8sYg==, tarball: file:vendor/forecode/forecode-next.tgz}
-    version: 2.0.0-alpha.3
+    resolution: {integrity: sha512-p8psXbeTSLye2GxP9iiiddv2u5e5FnFr/yCtgnHVsKT1AQ1jKBJ8+kBmTiPr5C9XTvy+NRTdZP/utKl119g7qw==, tarball: file:vendor/forecode/forecode-next.tgz}
+    version: 2.0.0-alpha.7
     engines: {node: '>=22.18'}
 
   '@forecode/runtime@file:vendor/forecode/forecode-runtime.tgz':
-    resolution: {integrity: sha512-vX5KCboORQ4HWImU0YX0vtNarNkP3xfRkQpCnmc7jhjydhyDgv30Nhg8+bwJ1HqaTMJ5j3EOHOzk1erUzIx/iw==, tarball: file:vendor/forecode/forecode-runtime.tgz}
-    version: 2.0.0-alpha.3
+    resolution: {integrity: sha512-4MLc/zMWsEiTrsjJMJw9xcw9ea033TzCPtnCCoxJON7v0a3LTENA6e9KUrwd39mzhNYEw1GBc1vhHVVZwbTW/Q==, tarball: file:vendor/forecode/forecode-runtime.tgz}
+    version: 2.0.0-alpha.7
     engines: {node: '>=22.18'}
 
   '@img/colour@1.1.0':
@@ -290,6 +290,22 @@ packages:
 
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
+
+  '@nats-io/jetstream@3.5.0':
+    resolution: {integrity: sha512-+auzo9mYvcsqq+H1ZBdSslkiPF96W4zbqpAT9Ni6ComcaA+j9cLpGGYYWpDqJCRrArZ8AxVAYvd7IxukZ/9z7w==}
+    engines: {node: '>= 22'}
+
+  '@nats-io/nats-core@3.5.0':
+    resolution: {integrity: sha512-iHsKhlzINdpL27pxvbHhBLRs4mnAKDfYrXMReBDNqvhKb/yVxz+Vz2rXujBAUiMsfOXFzixUK4Uu/qNnDRjZvA==}
+    engines: {node: '>= 22'}
+
+  '@nats-io/nkeys@2.1.0':
+    resolution: {integrity: sha512-vLMgwfPouG2Utp3hHUfdmMVEGEQ202tLES/pOAOfTJR5hwWGymm2mKuo3UMYv9kNw7awpcTBfEAljFqZcFm1lA==}
+    engines: {node: '>=18.0.0'}
+
+  '@nats-io/nuid@3.1.0':
+    resolution: {integrity: sha512-NC+JksVZl0zwpwsO6aIvsivqcqzgI2db0gCris/bSdZx56CdyniphijTfcjieUpR4HwZEiiid67NEviQ16sveA==}
+    engines: {node: '>= 20'}
 
   '@next/env@16.5.3':
     resolution: {integrity: sha512-nbG6LWUHzmaOmclRdHMWDlSUXqnCcYGlnDjSWCWt5YeuKNsRec3GQaBuG6mdK1lDYPnGTm6eurl7qbI4rwadwA==}
@@ -832,6 +848,9 @@ packages:
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
+  tweetnacl@1.0.3:
+    resolution: {integrity: sha512-6rt+RN7aOi1nGMyC4Xa5DdYiukl2UWCbcJft7YhxReBGQD7OAM8Pbxw6YMo4r2diNEA8FEmu32YOn9rhaiE5yw==}
+
   typescript@6.0.3:
     resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
     engines: {node: '>=14.17'}
@@ -957,6 +976,8 @@ snapshots:
     dependencies:
       '@forecode/core': file:vendor/forecode/forecode-core.tgz
       '@forecode/memory': file:vendor/forecode/forecode-memory.tgz
+      '@nats-io/jetstream': 3.5.0
+      '@nats-io/nats-core': 3.5.0
       nodemailer: 10.6.1
       postgres: 3.4.5
 
@@ -1099,6 +1120,21 @@ snapshots:
     dependencies:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
+
+  '@nats-io/jetstream@3.5.0':
+    dependencies:
+      '@nats-io/nats-core': 3.5.0
+
+  '@nats-io/nats-core@3.5.0':
+    dependencies:
+      '@nats-io/nkeys': 2.1.0
+      '@nats-io/nuid': 3.1.0
+
+  '@nats-io/nkeys@2.1.0':
+    dependencies:
+      tweetnacl: 1.0.3
+
+  '@nats-io/nuid@3.1.0': {}
 
   '@next/env@16.5.3': {}
 
@@ -1511,6 +1547,8 @@ snapshots:
 
   tslib@2.8.1:
     optional: true
+
+  tweetnacl@1.0.3: {}
 
   typescript@6.0.3: {}
 
