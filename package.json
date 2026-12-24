@@ -16,10 +16,10 @@
     "forecode:pack": "node tools/forecode-pack.mjs"
   },
   "dependencies": {
-    "@forecode/api": "2.0.0-alpha.7",
-    "@forecode/auth": "2.0.0-alpha.7",
-    "@forecode/core": "2.0.0-alpha.7",
-    "@forecode/runtime": "2.0.0-alpha.7",
+    "@forecode/api": "2.0.0-alpha.8",
+    "@forecode/auth": "2.0.0-alpha.8",
+    "@forecode/core": "2.0.0-alpha.8",
+    "@forecode/runtime": "2.0.0-alpha.8",
     "htmlparser2": "12.0.0",
     "jose": "6.2.13",
     "next": "16.5.3",

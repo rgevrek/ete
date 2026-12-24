@@ -80,43 +80,43 @@ packages:
     resolution: {integrity: sha512-Xz4Tpyki7XyrpbUK1jR1AhdAdaXyhhY4lZ3neLodmhpuWfy2PAQN5B46sAiU4liOXGLkHypn/qU+jvfWSCYYLA==}
 
   '@forecode/api@file:vendor/forecode/forecode-api.tgz':
-    resolution: {integrity: sha512-HQ/89zYWL8Yi2/Tz92hMzRVfESZ0cdtTMYGXdzHVIdI4qNO5tb99cNzc28reS+tiCwUMusa7BbYR2gBHP5lj2w==, tarball: file:vendor/forecode/forecode-api.tgz}
-    version: 2.0.0-alpha.7
+    resolution: {integrity: sha512-eAhSKTdS7uEF9KFLLp530DucLNQ/n3NgXXqKzMCXpIB5ctuPXsAI49+Z2CLk00Y3sKdUsr/BWEYPZsqSnuYkSg==, tarball: file:vendor/forecode/forecode-api.tgz}
+    version: 2.0.0-alpha.8
     engines: {node: '>=22.18'}
 
   '@forecode/auth@file:vendor/forecode/forecode-auth.tgz':
-    resolution: {integrity: sha512-Nr7OdPv3fLuEUgCodyBVn2j8xcpLyfcmANTmHgElvwV8q2UfX6rhpOGrsc0v0r8yyN4yaGARe5OxxBZRUK2ZVw==, tarball: file:vendor/forecode/forecode-auth.tgz}
-    version: 2.0.0-alpha.7
+    resolution: {integrity: sha512-/6AMeZR63xJZchwveUbnHUclfUVwvzbLM7KTxS4RAgTDIsbfyc6cUJ+I2uA/uWCqAIHrzGNNORz5MaQIm3xArw==, tarball: file:vendor/forecode/forecode-auth.tgz}
+    version: 2.0.0-alpha.8
     engines: {node: '>=22.18'}
 
   '@forecode/core@file:vendor/forecode/forecode-core.tgz':
-    resolution: {integrity: sha512-d7E/bjknSMIM5EiDrnwTbsx0Zci7Cr6Jj1P0rR8XhCeQbxn9XCaNY6ykFZj9ehyGZxWQGlPOEOUJ8rLg4GLn7w==, tarball: file:vendor/forecode/forecode-core.tgz}
-    version: 2.0.0-alpha.7
+    resolution: {integrity: sha512-S6HpYYGyMPFOMob/Ln0rq37s/UzacXvRhfrjE5wOeOMmBNa6hhRee2T+MYSTP6yheI2FgFLzE/8II0oqezAQUA==, tarball: file:vendor/forecode/forecode-core.tgz}
+    version: 2.0.0-alpha.8
     engines: {node: '>=22.18'}
 
   '@forecode/kubernetes@file:vendor/forecode/forecode-kubernetes.tgz':
-    resolution: {integrity: sha512-KlD7X6juHdmdOoEVxTvhxWXlmEcUA6v1E1auvqup/ojTdWj2GusgNR1DOwlvUwDVTwWcKNzKPoUaPVAJbhSTdQ==, tarball: file:vendor/forecode/forecode-kubernetes.tgz}
-    version: 2.0.0-alpha.7
+    resolution: {integrity: sha512-SHT75oZArkxqstdSbvhcZd0LYhyDbK0hTMPmp/r44SfS7yB+9YDmx9vZ/FCGr0E1wzjd0LyHnh9h3EU84tJv6A==, tarball: file:vendor/forecode/forecode-kubernetes.tgz}
+    version: 2.0.0-alpha.8
     engines: {node: '>=22.18'}
 
   '@forecode/local@file:vendor/forecode/forecode-local.tgz':
-    resolution: {integrity: sha512-F51Tv7cUkS/9tmtQlorLnHawk7+mklMHu99VNrjDBbJKDfrNUuzDJUEtAiiEkAAlQKRo0i7tdnsmLk6+C8l8RA==, tarball: file:vendor/forecode/forecode-local.tgz}
-    version: 2.0.0-alpha.7
+    resolution: {integrity: sha512-vL2/OVfhoiTaxibKcUE6OkK/y+/9hYJUaK3Lnl7TQLeZGW30MdK1D68BaQApVcq10NLiCZzhAvUV8i7CHJp7JQ==, tarball: file:vendor/forecode/forecode-local.tgz}
+    version: 2.0.0-alpha.8
     engines: {node: '>=22.18'}
 
   '@forecode/memory@file:vendor/forecode/forecode-memory.tgz':
-    resolution: {integrity: sha512-yqZSickbp4vuRF76t4h9mn961j/+YW6NS88dcPpnJE2p7buEzNddvkGMOp/vQUWtwj6K7Yl9xMNdE47DmTW33Q==, tarball: file:vendor/forecode/forecode-memory.tgz}
-    version: 2.0.0-alpha.7
+    resolution: {integrity: sha512-Kw3uhRs/ViD58vldggEp5ll+VjbFneFA6Pl9AIj+aJUxqtEHEVvnMIOhyibgBuR5BLnd0Igy63AJDDg7KJgBfQ==, tarball: file:vendor/forecode/forecode-memory.tgz}
+    version: 2.0.0-alpha.8
     engines: {node: '>=22.18'}
 
   '@forecode/next@file:vendor/forecode/forecode-next.tgz':
-    resolution: {integrity: sha512-p8psXbeTSLye2GxP9iiiddv2u5e5FnFr/yCtgnHVsKT1AQ1jKBJ8+kBmTiPr5C9XTvy+NRTdZP/utKl119g7qw==, tarball: file:vendor/forecode/forecode-next.tgz}
-    version: 2.0.0-alpha.7
+    resolution: {integrity: sha512-0+nFqQn1eC8gvDID7LnYRRgSS+crgG3I2nIDKWKrIcsee4ni7ikQcnbvmyBS2kRxcl9GdFeaYbELxkxGm5J7CQ==, tarball: file:vendor/forecode/forecode-next.tgz}
+    version: 2.0.0-alpha.8
     engines: {node: '>=22.18'}
 
   '@forecode/runtime@file:vendor/forecode/forecode-runtime.tgz':
-    resolution: {integrity: sha512-4MLc/zMWsEiTrsjJMJw9xcw9ea033TzCPtnCCoxJON7v0a3LTENA6e9KUrwd39mzhNYEw1GBc1vhHVVZwbTW/Q==, tarball: file:vendor/forecode/forecode-runtime.tgz}
-    version: 2.0.0-alpha.7
+    resolution: {integrity: sha512-QChDv8454GrfJIA8k+jvD0o7dRwz7vL4qMKLhJe62ae1FGT92jTR7LmB8usJDEWw4dcSHL+naXkUYMpQn5EkLA==, tarball: file:vendor/forecode/forecode-runtime.tgz}
+    version: 2.0.0-alpha.8
     engines: {node: '>=22.18'}
 
   '@img/colour@1.1.0':
